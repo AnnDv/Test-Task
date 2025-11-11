@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import {
   Box,
   Container,
@@ -75,6 +75,10 @@ export const FleetSection = () => {
   const [visibleCount, setVisibleCount] = useState(
     isMobile ? 3 : fleetData.length
   );
+
+  useEffect(() => {
+    setVisibleCount(isMobile ? 3 : fleetData.length);
+  }, [fleetData.length, isMobile]);
 
   const handleShowMore = () => {
     setVisibleCount(fleetData.length);
