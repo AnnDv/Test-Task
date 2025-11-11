@@ -5,11 +5,11 @@ export const HeroSection = () => {
   return (
     <Box
       sx={{
-        height: "677px",
+        height: { xs: "600px", md: "677px" },
         width: "100%",
         textAlign: "center",
         color: "#fff",
-        backgroundImage: 'url("./images/hero.jpg")',
+        backgroundImage: 'url("./assets/hero.jpg")',
         backgroundSize: "cover",
         backgroundPosition: "center",
         backgroundRepeat: "no-repeat",
@@ -28,13 +28,19 @@ export const HeroSection = () => {
         },
       }}
     >
-      <Box sx={{ position: "relative", zIndex: 1, padding: "32px 0 0 40px" }}>
+      <Box
+        sx={{
+          position: "relative",
+          zIndex: 1,
+          padding: { xs: 0, md: "32px 0 0 40px" },
+        }}
+      >
         <Typography
           sx={{
             color: "#1EACC7",
             fontFamily: "Times New Roman",
             fontWeight: 700,
-            fontSize: "59px",
+            fontSize: { xs: "46px", md: "59px" },
           }}
         >
           The Best Limos
@@ -54,7 +60,7 @@ export const HeroSection = () => {
             fontWeight: 700,
             fontFamily: "Montserrat",
             color: "#fff",
-            fontSize: "111px",
+            fontSize: { xs: "46px", md: "111px" },
             lineHeight: 1.2,
           }}
         >
